@@ -7,5 +7,6 @@
 * **Инструменты:** Git, GitHub, VS Code, Node.js
 * **Направления:** Telegram-автоматизация, Web Development, Утилиты для ПК
 
-#### ✈ Мой Telegram:
-![Telegram](https://t.me/SM0K3N)
+#### ✈️ Связь со мной:
+* Telegram: [@SM0K3N](https://t.me/SM0K3N)
+
