@@ -8,5 +8,5 @@
 * **Направления:** Telegram-автоматизация, Web Development, Утилиты для ПК
 
 #### ✈️ Связь со мной:
-* Telegram: [@SM0K3N](https://t.me/SM0K3N)
+* Telegram: [@SM0K3NS](https://t.me/SM0K3NS)
 
